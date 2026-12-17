@@ -52,6 +52,12 @@ Values represent the best reported test accuracy for each task and experimental 
 
 These results demonstrate the potential of dataset expansion. They do not establish real-world deployment performance.
 
+### Performance Comparison
+
+![Model Performance Comparison](performance-comparison.png)
+
+*Comparison of test accuracy between Saudi-only and integrated data experiments.*
+
 ## My Contributions
 
 - Research methodology and experimental design
